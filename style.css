@@ -1,0 +1,33 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    height: 100vh;
+}
+
+header{
+    display: flex;
+   justify-content: space-between;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+}
+.client-name{
+    font-size: large;
+    color: rgb(2, 2, 61);
+}
+
+
+
+.about-section{
+    text-align: center;
+}
+.skills-section{
+    text-align: center;
+}
+.project-section{
+    text-align: center;
+}
+.reccommendation-section{
+    text-align: center;
+}
